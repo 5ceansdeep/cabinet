@@ -48,7 +48,7 @@
   --font-sans: var(--font-inter);
   --font-mono: var(--font-mono-concept);
   --font-letter: var(--font-nanum), "Nanum Myeongjo", serif;
-  --font-subtitle: var(--font-chosun), "Gulim", sans-serif;
+  --font-subtitle: var(--font-chosun), var(--font-chosun-hanja), "Gulim", sans-serif;
 }
 
 /* 아이폰 사파리(iOS 26)는 상단 상태바 띠를 페이지 바탕색으로 칠한다 — html 에 색이 없으면 흰 띠가 검은 방 위를 덮었다(10/6) */

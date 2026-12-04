@@ -14,7 +14,7 @@ import { THERMAL_FLOPPY } from "./thermal";
    링크는 대부분 휴대폰에서 열린다 — 3D 없이 가볍게, 세로 화면 먼저. 뒤에는 카드처럼 앨범 표지를 깐다(10/2 — 넓은 화면만 깔았더니 휴대폰에선 안 보였다).
    로고·구김·바코드·감열지 플로피는 카드(Card.tsx·thermal.ts)와 같은 것. 글꼴은 page.tsx 가 next/font 변수로 건넨다 */
 
-const MONO = "var(--font-plex), var(--font-chosun), monospace";
+const MONO = "var(--font-plex), var(--font-chosun), var(--font-chosun-hanja), monospace";
 const SWATCH = ["#1e3a5f", "#5b3a5f", "#2f5f4a", "#6a4a2a", "#3a3f5f"];
 
 /* 뒤에 깔리는 앨범 표지 한 줄(다섯 장) — 넓은 화면은 영수증 좌우에, 휴대폰은 화면 반씩 채워 영수증 뒤·위아래로 보인다 */

@@ -24,6 +24,7 @@ const SWATCH = ["#1e3a5f", "#5b3a5f", "#2f5f4a", "#6a4a2a", "#3a3f5f"]; // 표�
 /* 구겨진 감열지 — public/paper-crumple.png(scripts/crumple.mjs 가 만든 그늘·빛 반투명 층)을 종이색 위에 늘려 덮는다.
    10/2 사용자: 빛줄기 몇 줄로 흉내 낸 구김이 "그래픽" 같았다 — 조각면마다 빛을 다르게 받는 진짜 구김 그림으로 */
 export const PAPER_IMAGE = "/paper-crumple.png";
+export const PAPER_IMAGE_WEB = "/paper-crumple.webp"; // 공유 페이지용 — 같은 그림을 WebP 로(1,055KB → 411KB). 카드 이미지(Satori)는 PNG 를 쓴다
 
 /* 막대 굵기를 글자에서 뽑은 장식 바코드 — 같은 편지면 같은 무늬 */
 export function barsOf(seed: string) {

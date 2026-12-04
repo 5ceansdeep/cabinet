@@ -6,7 +6,7 @@ import { SHARED_DIALOGUE as D } from "@/components/landing/lines";
 import PlayerBar from "@/components/results/PlayerBar";
 import type { Track } from "@/components/results/tracks";
 import { logEvent } from "@/lib/api";
-import { barsOf, INK, Logo, PAPER, PAPER_IMAGE } from "./Card";
+import { barsOf, INK, Logo, PAPER, PAPER_IMAGE_WEB } from "./Card";
 import type { PublicShelf } from "./public";
 import { THERMAL_FLOPPY } from "./thermal";
 
@@ -53,7 +53,7 @@ export default function SharedShelf({ shelf }: { shelf: PublicShelf }) {
         {/* 영수증 — 구겨진 감열지(paper-crumple.png), 고정폭 글씨. accent 를 잉크로 바꿔 재생바(PlayerBar)도 영수증 색으로 */}
         <article
           className="flex flex-col px-6 pt-7 pb-6 text-[13.5px] leading-[1.45] shadow-[0_30px_70px_rgba(0,0,0,.55)] [word-break:keep-all]"
-          style={{ backgroundColor: PAPER, backgroundImage: `url(${PAPER_IMAGE})`, backgroundSize: "100% 100%", color: INK, fontFamily: MONO, ["--accent" as string]: INK }}
+          style={{ backgroundColor: PAPER, backgroundImage: `url(${PAPER_IMAGE_WEB})`, backgroundSize: "100% 100%", color: INK, fontFamily: MONO, ["--accent" as string]: INK }}
         >
           <Logo display="var(--font-anton)" scale={0.5} />
           {/* eslint-disable-next-line @next/next/no-img-element -- 감열지 플로피(SVG data URL) */}
